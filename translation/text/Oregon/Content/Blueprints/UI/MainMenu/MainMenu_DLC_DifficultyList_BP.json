@@ -1,0 +1,6 @@
+{
+  "Oregon/Content/Blueprints/UI/MainMenu/MainMenu_DLC_DifficultyList_BP.uexp::ButtonText_Easy/Text@0x4920": "쉬움",
+  "Oregon/Content/Blueprints/UI/MainMenu/MainMenu_DLC_DifficultyList_BP.uexp::ButtonText_Hard/Text@0x4B8B": "어려움",
+  "Oregon/Content/Blueprints/UI/MainMenu/MainMenu_DLC_DifficultyList_BP.uexp::ButtonText_Medium/Text@0x4DF6": "보통",
+  "Oregon/Content/Blueprints/UI/MainMenu/MainMenu_DLC_DifficultyList_BP.uexp::ButtonTextBlock/Text@0x5063": "난이도 부담 없이 스토리를 즐기고 싶은 플레이어에게 적합합니다."
+}

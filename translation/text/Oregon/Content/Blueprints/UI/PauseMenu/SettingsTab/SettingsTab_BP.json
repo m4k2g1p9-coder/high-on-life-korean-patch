@@ -1,0 +1,5 @@
+{
+  "Oregon/Content/Blueprints/UI/PauseMenu/SettingsTab/SettingsTab_BP.uexp::Default__SettingsTab_BP_C/FramerateLimitOptions[0]@0x29ED3": "무제한",
+  "Oregon/Content/Blueprints/UI/PauseMenu/SettingsTab/SettingsTab_BP.uexp::FramerateLimit_PMComboBox/SettingName@0x3D520": "프레임 속도 제한",
+  "Oregon/Content/Blueprints/UI/PauseMenu/SettingsTab/SettingsTab_BP.uexp::SubmenuTitle_TextBlock/Text@0x45475": "일반"
+}

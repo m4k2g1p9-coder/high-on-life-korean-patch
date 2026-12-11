@@ -1,0 +1,4 @@
+{
+  "NetworkErrors::HostClosedConnection": "호스트가 연결을 종료했습니다.",
+  "OnlineSubsystemSteam::OnlineServiceName": "Steam"
+}

@@ -1,0 +1,4 @@
+{
+  "Oregon/Content/Blueprints/UI/FinalUI/Warpbases/BP_SkatePointsHUD.uexp::Get_TrickPoints_Text/EX_TextConst@0x1112": "{Points} X {Multiplier}",
+  "Oregon/Content/Blueprints/UI/FinalUI/Warpbases/BP_SkatePointsHUD.uexp::Get_TrickPoints_Text/EX_TextConst@0x1547": "{Points} X {Multiplier}"
+}

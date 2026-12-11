@@ -1,0 +1,6 @@
+{
+  "Oregon/Content/Blueprints/UI/MainMenu/MainMenu_DeleteSlotPrompt_BP.uexp::TextBlock/Text@0x26EE": "새 게임을 시작할까요?\r\n지금까지의 진행 상황이 삭제됩니다!",
+  "Oregon/Content/Blueprints/UI/MainMenu/MainMenu_DeleteSlotPrompt_BP.uexp::TextBlock_123/Text@0x295D": "새 게임",
+  "Oregon/Content/Blueprints/UI/MainMenu/MainMenu_DeleteSlotPrompt_BP.uexp::TextBlock_165/Text@0x2B6C": "새 게임 시작",
+  "Oregon/Content/Blueprints/UI/MainMenu/MainMenu_DeleteSlotPrompt_BP.uexp::TextBlock_90/Text@0x2DC7": "취소"
+}

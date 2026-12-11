@@ -1,0 +1,7 @@
+{
+  "Oregon/Content/Blueprints/Prototype/XenoSlaughter/HUD/XS_ControlsScreen.uexp::TextBlock/Text@0x25BD": "이동",
+  "Oregon/Content/Blueprints/Prototype/XenoSlaughter/HUD/XS_ControlsScreen.uexp::TextBlock_1/Text@0x2660": "점프",
+  "Oregon/Content/Blueprints/Prototype/XenoSlaughter/HUD/XS_ControlsScreen.uexp::TextBlock_118/Text@0x2703": "조준",
+  "Oregon/Content/Blueprints/Prototype/XenoSlaughter/HUD/XS_ControlsScreen.uexp::TextBlock_2/Text@0x2896": "발사",
+  "Oregon/Content/Blueprints/Prototype/XenoSlaughter/HUD/XS_ControlsScreen.uexp::TextBlock_3/Text@0x293A": "상호작용"
+}

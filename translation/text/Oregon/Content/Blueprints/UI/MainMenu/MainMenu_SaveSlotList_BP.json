@@ -1,0 +1,3 @@
+{
+  "Oregon/Content/Blueprints/UI/MainMenu/MainMenu_SaveSlotList_BP.uexp::InitSaveSlotButton/EX_TextConst@0x2618": "{Month}/{Day}/{Year} {Hour}:{Minutes} {Suffix}"
+}

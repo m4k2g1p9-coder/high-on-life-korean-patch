@@ -1,0 +1,14 @@
+{
+  "XeSSStringTable::XESS_BALANCED": "균형",
+  "XeSSStringTable::XESS_QUALITY_DESCRIPTION": "고화질 업스케일링을 우선합니다.",
+  "XeSSStringTable::XESS_BALANCED_DESCRIPTION": "성능과 화질의 균형을 맞춥니다.",
+  "XeSSStringTable::XESS_ULTRA_QUALITY_DESCRIPTION": "최고 화질 업스케일링을 우선합니다.",
+  "XeSSStringTable::XESS_PERFORMANCE_DESCRIPTION": "게임 성능 향상을 우선합니다.",
+  "XeSSStringTable::XESS_DESCRIPTION_MINIMUM": "Intel® Xe Super Sampling (XeSS) 기술은 머신러닝을 활용해 뛰어난 화질과 더 높은 성능을 제공합니다.",
+  "XeSSStringTable::XESS_DESCRIPTION_SHORT": "Intel® Xe Super Sampling (XeSS) 기술은 머신러닝을 활용해 뛰어난 화질과 더 높은 성능을 제공합니다. 하드웨어 가속 XeSS는 Xe-HPG 마이크로아키텍처 기반 GPU에 최적화되어 있습니다.",
+  "XeSSStringTable::XESS_OFF": "끄기",
+  "XeSSStringTable::XESS_PERFORMANCE": "성능",
+  "XeSSStringTable::XESS_QUALITY": "품질",
+  "XeSSStringTable::XESS_OFF_DESCRIPTION": "Intel XeSS를 끕니다.",
+  "XeSSStringTable::XESS_ULTRA_QUALITY": "최고 품질"
+}
