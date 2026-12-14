@@ -1,0 +1,67 @@
+{
+    "title":  "High on Life 한글패치",
+    "note":  "게임이 설치된 폴더를 확인하고 [설치]를 누르세요. Python 3.8 이상이 필요합니다.",
+    "games":  [
+                  {
+                      "name":  "High on Life 한글패치",
+                      "detect":  [
+                                     "Oregon\\Content\\Paks"
+                                 ],
+                      "steamAppId":  "1583230",
+                      "steamDirs":  [
+                                        "HighOnLife"
+                                    ],
+                      "actions":  [
+                                      {
+                                          "id":  "install",
+                                          "label":  "설치",
+                                          "run":  "install.py",
+                                          "args":  [
+                                                       "install",
+                                                       "--game-dir",
+                                                       "{dir}"
+                                                   ],
+                                          "pyFlags":  [
+                                                          "-S",
+                                                          "-B"
+                                                      ],
+                                          "done":  "설치를 마쳤습니다.",
+                                          "python":  "3.8"
+                                      },
+                                      {
+                                          "id":  "restore",
+                                          "label":  "제거",
+                                          "run":  "install.py",
+                                          "args":  [
+                                                       "remove",
+                                                       "--game-dir",
+                                                       "{dir}"
+                                                   ],
+                                          "pyFlags":  [
+                                                          "-S",
+                                                          "-B"
+                                                      ],
+                                          "done":  "한글패치를 지웠습니다.",
+                                          "confirm":  "한글패치를 지울까요?",
+                                          "python":  "3.8"
+                                      },
+                                      {
+                                          "id":  "check",
+                                          "label":  "상태 확인",
+                                          "run":  "install.py",
+                                          "args":  [
+                                                       "check",
+                                                       "--game-dir",
+                                                       "{dir}"
+                                                   ],
+                                          "pyFlags":  [
+                                                          "-S",
+                                                          "-B"
+                                                      ],
+                                          "done":  "상태 확인을 마쳤습니다. 아래 기록을 보세요.",
+                                          "python":  "3.8"
+                                      }
+                                  ]
+                  }
+              ]
+}
